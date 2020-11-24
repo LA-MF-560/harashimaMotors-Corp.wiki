@@ -1,0 +1,3 @@
+Welcome to the harashimaMotors-Corp wiki!
+
+This project is dedicated to honour my Prof. Harasim with whom we had a great time during study beteween 2002 and 2008...
