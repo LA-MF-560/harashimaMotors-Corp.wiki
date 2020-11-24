@@ -11,6 +11,8 @@ This car can also have advanced security systems...
 [Dragster mode - for high speed straight runs]
 
 
+It will all start from permission rights through Systems Engineering or contacts to existing car manufactures.
+
 Hope some car designers will join me..
 
 
