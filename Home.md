@@ -13,6 +13,9 @@ This car will also have advanced security systems...
 
 It will all start from permission rights through Systems Engineering or contacts to existing car manufactures.
 
+'Keep on driving'
+
 Hope some car designers will join me..
+
 
 
