@@ -1,6 +1,6 @@
 Welcome to the harashimaMotors-Corp wiki!
 
-First of all I would like to say thank you to Prof. Harasim. We had a Great time at University of Applied Sciences in Landshut (Germany).
+First of all I would like to say thank you to Prof. Harasim. We had a Great time at University of Applied Sciences in Landshut (Germany) while studying Information Technology (IT) in 2008.
 
 
 The basic idea is to develop a hypercar powered by a atomic battery / [option: nuclear compression] or microNuclearReactor with a range of 250000km without ever reflueling.
