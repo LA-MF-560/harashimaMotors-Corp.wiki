@@ -4,7 +4,7 @@ First of all I would like to say thank you to Prof. Harasim. We had a Great time
 
 
 The basic idea is to develop a hypercar powered by a atomic battery / [option: nuclear compression] or microNuclearReactor with a range of 250000km without ever reflueling.
-There will be a build-in security system in this type of engine that makes it impossible that any incidents even happens. A sofisticated locking system or liquid blocking system.
+There will be a build-in security system in this type of engine that makes it impossible that any incidents even happens. A sofisticated locking system or liquid blocking system (or neutrolizer).
 It's also the aim that showing the people that atomic energy is a 100% save energy source.
 
 This car will also have advanced security systems...
