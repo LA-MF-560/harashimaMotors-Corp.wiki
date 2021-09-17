@@ -12,7 +12,7 @@ This car will also have advanced security systems...
 [Dragster mode - for high speed straight runs]
 
 
-It will all start from permission rights through Systems Engineering or contacts to existing car manufactures.
+It will all start from permission rights through Systems Engineering or contacts to existing car manufactures (like Arash,...).
 
 'Keep on driving'
 
