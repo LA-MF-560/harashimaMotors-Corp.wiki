@@ -15,7 +15,7 @@ This car will also have advanced security systems...
 It will all start from permission rights through Systems Engineering or contacts to existing car manufactures (like Arash,...).
 When talking to Arash. We can develop 'Active Mode'. Just design the logo or keep it secret. I think it's all a personal decision or kind of style.
 
-Just join this project conttribute. I will evaluate..
+Just join this project contribute. I will evaluate..
 
 'Keep on driving'
 
