@@ -3,7 +3,7 @@ Welcome to the harashimaMotors-Corp wiki!
 First of all I would like to say thank you to Prof. Harasim. We had a Great time at University of Applied Sciences in Landshut (Germany) while studying Information Technology (IT) in 2008.
 
 
-The basic idea is to develop a hypercar powered by a atomic battery / [option: nuclear compression] or microNuclearReactor with a range of 250000km without ever reflueling.
+The basic idea is to develop a hypercar powered by a atomic battery / [option: nuclear compression] or microNuclearReactor with a range of 250000km without ever reflueling. I call it the'harashimaEngine'.
 There will be a build-in security system in this type of engine that makes it impossible that any incidents even happens. A sofisticated locking system or liquid blocking system (or neutrolizer).
 It's also the aim that showing the people that atomic energy is a 100% save energy source.
 
